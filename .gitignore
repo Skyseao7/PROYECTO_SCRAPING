@@ -1,0 +1,34 @@
+# Virtual environments
+env/
+venv/
+.venv/
+envscraping/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Local data outputs
+data/raw/
+*.csv
+*.xlsx
+
+# OS files
+Thumbs.db
+.DS_Store
