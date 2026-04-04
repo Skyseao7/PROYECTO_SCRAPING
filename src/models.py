@@ -17,6 +17,7 @@ STANDARD_COLUMNS = [
     "odd_draw",
     "odd_away",
     "has_pa",
+    "offer_tags",
     "scraped_at",
 ]
 
@@ -34,6 +35,7 @@ class MatchOdds:
     odd_draw: float | None
     odd_away: float | None
     has_pa: bool
+    offer_tags: str
     scraped_at: str
 
     def to_dict(self) -> dict[str, Any]:
